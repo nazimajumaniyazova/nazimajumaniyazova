@@ -15,31 +15,33 @@ I hold a degree in Applied Mathematics and Computer Science and mentor aspiring 
 
 ## Engineering Focus
 
-- Frontend architecture and modernization of enterprise applications
-- Banking risk assessment and financial analytics
-- Automated document workflows, non-performing loan management, and litigation tracking
-- Real-time dashboards and performance optimization
-- Reusable components, automated testing, and code quality
+- Modernizing enterprise applications by migrating them to new frontend architectures
+- Building and maintaining microfrontends within microservices-based systems
+- Developing reusable, configuration-driven widgets for PLATMA’s low-code visual app builder
+- Building banking tools for risk assessment and financial analytics
+- Automating business processes across document workflows, non-performing loan (NPL) management, and litigation tracking
+- Optimizing real-time dashboard performance and building interactive, resizable charts
+- Improving application reliability with reusable component systems and automated tests
 
 ## Selected Projects
 
-### [Buzzkill](https://github.com/nazimajumaniyazova/buzzkill) · [Live demo](https://buzzkill-five.vercel.app/)
+### 🎮 [Buzzkill](https://github.com/nazimajumaniyazova/buzzkill) · [Live demo](https://buzzkill-five.vercel.app/)
 
 A modular browser game with a reusable design system, independent game logic, offline support, and automated tests.
 
-React · TypeScript · TanStack Query · Storybook · Vitest · Playwright
+**React · TypeScript · TanStack Query · Storybook · Vitest · Playwright**
 
-### [Sliding Puzzle](https://github.com/nazimajumaniyazova/puzzle-game) · [Live demo](https://nazimajumaniyazova.github.io/puzzle-game/)
+### 🧩 [Sliding Puzzle](https://github.com/nazimajumaniyazova/puzzle-game) · [Live demo](https://nazimajumaniyazova.github.io/puzzle-game/)
 
 An offline puzzle with solvable boards and property-based tests. A Web Worker searches for the shortest solution on boards up to 4×4 and falls back to a constructive solver when needed.
 
-TypeScript · Web Workers · Vite · Vitest · Playwright
+**TypeScript · Web Workers · Vite · Vitest · Playwright**
 
-### [Developer Portfolio](https://github.com/nazimajumaniyazova/nazimajumaniyazova.github.io)
+### 💻 [Developer Portfolio](https://github.com/nazimajumaniyazova/nazimajumaniyazova.github.io)
 
 An interactive portfolio inspired by code editors, with a command palette, terminal, split views, and customizable themes.
 
-JavaScript · HTML · CSS
+**JavaScript · HTML · CSS**
 
 ## Technical Stack
 
@@ -47,8 +49,13 @@ JavaScript · HTML · CSS
 | --- | --- |
 | Core | TypeScript, JavaScript, React, Vue.js |
 | State & Data | Redux, TanStack Query |
-| UI & Styling | Tailwind CSS, MUI, Ant Design, Storybook |
+| UI & Styling | Tailwind CSS, MUI, Ant Design |
+| Component Development | Storybook |
 | Testing | Jest, React Testing Library, Vitest, Playwright |
-| Integration | REST APIs, WebSockets |
+| Architecture | SPAs, microfrontends, microservices-based systems |
+| Integration | REST APIs, WebSockets, Node-RED |
+| Data Visualization | ApexCharts, ECharts, Plotly |
+| Configuration | JSON, JSON5 |
 | Tooling | Git, Vite, Webpack |
-| Data Visualization | ApexCharts, ECharts |
+
+**Currently exploring:** AI Engineering, LLM integration, AI agents, Model Context Protocol (MCP), and intelligent workflow automation.
