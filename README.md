@@ -1,34 +1,68 @@
-<img src='https://raw.githubusercontent.com/nazimajumaniyazova/nazimajumaniyazova/main/gif.gif' width='200"'> 
+# Nazima Jumaniyazova
 
-## Hi, I'm Nazima
-I'm coding enthusiast. Former math teacher. And now Front-end developer. 
-<br/>  
+**Frontend Engineer**
 
+I have around five years of commercial experience building web applications, including enterprise banking and financial products.
 
-## My Skill Set  
+I work primarily with React and TypeScript, focusing on frontend architecture, performance, and application reliability.
 
+[Portfolio](https://nazimajumaniyazova.github.io/)
 
-### Frontend  
-<div align="center">  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bem.svg" alt="BEM" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/woocommerce.png" alt="WooCommerce" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/sass-original.svg" alt="Sass" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/webpack-original.svg" alt="Webpack" height="50" />  
-</div>  
+## Engineering Focus
 
-<br/>  
+- Building maintainable frontend architectures for enterprise applications.
+- Developing real-time dashboards and integrating WebSockets.
+- Improving web performance and application reliability.
+- Designing type-safe integrations with REST APIs.
+- Reviewing code and mentoring developers.
 
+## Selected Work
 
-## My Codewars Account
+### [Buzzkill](https://github.com/nazimajumaniyazova/buzzkill)
 
-![Codewars](https://github.r2v.ch/codewars?user=nazima.jm/&stroke=%23BB432C)
+A React and TypeScript browser game built around a modular architecture, with a reusable design system, independent game logic, offline support, and automated testing.
 
+**React · TypeScript · TanStack Query · Storybook · Vitest · Playwright**
 
+[Live Demo](https://buzzkill-five.vercel.app/) · [Source Code](https://github.com/nazimajumaniyazova/buzzkill)
+
+### [Sliding Puzzle](https://github.com/nazimajumaniyazova/puzzle-game)
+
+A TypeScript sliding puzzle with a shortest-path solver running in a Web Worker, solvable board generation, offline support, and property-based testing.
+
+**TypeScript · Web Workers · Vite · Vitest · Playwright**
+
+[Live Demo](https://nazimajumaniyazova.github.io/puzzle-game/) · [Source Code](https://github.com/nazimajumaniyazova/puzzle-game)
+
+### [Developer Portfolio](https://github.com/nazimajumaniyazova/nazimajumaniyazova.github.io)
+
+An interactive developer portfolio built with vanilla JavaScript, featuring a code-editor-inspired interface, command palette, terminal, split views, and customizable themes.
+
+**JavaScript · HTML · CSS**
+
+[Live Demo](https://nazimajumaniyazova.github.io/) · [Source Code](https://github.com/nazimajumaniyazova/nazimajumaniyazova.github.io)
+
+## Technical Stack
+
+| Category | Technologies |
+|---|---|
+| Languages | TypeScript, JavaScript |
+| Frontend | React, Vue.js |
+| State Management | Redux |
+| Styling | Tailwind CSS, CSS |
+| API Integration | REST APIs, WebSockets |
+| Version Control | Git |
+
+## Currently Learning
+
+I'm expanding my expertise into AI Engineering, exploring how language models and intelligent automation can be integrated into software applications.
+
+- Large Language Model (LLM) integration
+- AI agents and tool use
+- Model Context Protocol (MCP)
+- Function calling
+- Workflow automation
+
+## Connect
+
+Explore my [portfolio](https://nazimajumaniyazova.github.io/) to learn more about my experience, projects, and ways to get in touch.
